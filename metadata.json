@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUSPULSE AI",
+  "description": "An intelligent campus operating system connecting students, faculty, and administrators with grounded CAMPUSGPT AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
